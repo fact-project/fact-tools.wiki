@@ -6,4 +6,4 @@ Suppose we have two properties infile and drsfile in our XML.
 
 Than you can change this properties from command line via their name by doing:
 
-`java -jar fact-tools.jar my_process.xml -Dinfile="<path_to_infile>" -Ddrsfile="<path_to_drs_file>"
+`java -jar fact-tools.jar my_process.xml -Dinfile="<path_to_infile>" -Ddrsfile="<path_to_drs_file>"`
